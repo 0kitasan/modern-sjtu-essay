@@ -1,0 +1,16 @@
+# Compiled outputs
+*.pdf
+page-*.png
+*.svg
+
+# Keep repository assets tracked
+!assets/
+!assets/*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
