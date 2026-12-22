@@ -24,7 +24,6 @@
    - 修改字体列表时，必须保留 Windows（`SimSun`/`SimHei`/`Times New Roman`）、macOS（`Songti SC`/`Heiti SC`）与 Linux（`Noto Serif CJK SC`/`Noto Sans CJK SC`/`Liberation Serif`/`Liberation Sans`）的完整回退链。
    - 本仓库默认不内置 `fonts/` 目录与商业字体文件。
 
-## 协作与学术规范边界
+## 修改与验证规范
 
-- 课程结业论文通常明确要求**严禁 AI 写作**。协助用户时，聚焦于**排版模板维护、格式调试、结构提纲建议、文献格式规范**等技术与辅助工作，不要代写论文正文内容。
 - 修改 `template.typ` 后，若环境中有 `typst` 命令，应运行 `typst compile main.typ /tmp/test.pdf` 验证编译无报错；若环境中无 `typst`，须人工仔细核对语法与作用域。
