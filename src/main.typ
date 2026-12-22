@@ -1,7 +1,7 @@
 #import "template.typ": paper, references
 
-// 编译输出示例：
-// typst compile main.typ "学号-姓名-结课论文.pdf"
+// 编译输出示例（在仓库根目录运行）：
+// typst compile src/main.typ "学号-姓名-结课论文.pdf"
 
 #show: paper.with(
   subtitle: "研究生课程结业论文",

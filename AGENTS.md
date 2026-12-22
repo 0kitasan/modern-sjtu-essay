@@ -6,13 +6,13 @@
 
 - **项目名称**：`modern-sjtu-essay`
 - **适用范围**：上海交通大学研究生思政课、人文社科及通识类课程结业论文（区别于学位论文 `thesis` 与工科实验报告 `report`）。
-- **架构原则**：严格保持**内容与模板分离**：
-  - `template.typ`：仅维护排版规则、字体配置、封面布局、标题/脚注/参考文献样式。
-  - `main.typ`：仅存放论文元信息与具体文章内容。
-  - `refs.bib`：存放 BibTeX 参考文献条目。
-  - `assets/`：存放校徽及正文插图资源。
+- **架构原则**：严格保持**内容与模板分离**，Typst 源文件统一放在 `src/` 目录：
+  - `src/template.typ`：仅维护排版规则、字体配置、封面布局、标题/脚注/参考文献样式。
+  - `src/main.typ`：仅存放论文元信息与具体文章内容。
+  - `src/refs.bib`：存放 BibTeX 参考文献条目。
+  - `src/assets/`：存放校徽及正文插图资源。
 
-## 核心格式红线（修改 `template.typ` 时须保持兼容）
+## 核心格式红线（修改 `src/template.typ` 时须保持兼容）
 
 1. **Typst 版本**：面向 Typst `>= 0.13`（使用 `first-line-indent: (amount: 2em, all: true)` 等现代特性）。
 2. **页面与字号**：
@@ -26,4 +26,4 @@
 
 ## 修改与验证规范
 
-- 修改 `template.typ` 后，若环境中有 `typst` 命令，应运行 `typst compile main.typ /tmp/test.pdf` 验证编译无报错；若环境中无 `typst`，须人工仔细核对语法与作用域。
+- 修改 `src/template.typ` 后，若环境中有 `typst` 命令，应运行 `typst compile src/main.typ /tmp/test.pdf` 验证编译无报错；若环境中无 `typst`，须人工仔细核对语法与作用域。

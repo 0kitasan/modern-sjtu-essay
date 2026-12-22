@@ -4,8 +4,8 @@ page-*.png
 *.svg
 
 # Keep repository assets tracked
-!assets/
-!assets/*
+!src/assets/
+!src/assets/*
 
 # OS / Editor
 .DS_Store

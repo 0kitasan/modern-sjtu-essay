@@ -8,14 +8,15 @@
 
 ```text
 modern-sjtu-essay/
-├── template.typ        # 模板层：页面、字体、封面、标题编号、页下脚注、参考文献样式
-├── main.typ            # 内容层：论文元信息、摘要、关键词与正文（写作时只需修改此文件）
-├── refs.bib            # 参考文献库（可选，支持 GB/T 7714-2015 自动排版）
-├── assets/
-│   └── sjtu-logo.png   # 封面校徽校名图（可按需替换或留空回退为纯文字校名）
-├── README.md           # 项目说明
-├── REFERENCES.md       # AI 协作说明、Typst Skills 与其他 SJTU 模板参考
-└── AGENTS.md           # AI 协作规范与项目约束
+├── src/
+│   ├── template.typ        # 模板层：页面、字体、封面、标题编号、页下脚注、参考文献样式
+│   ├── main.typ            # 内容层：论文元信息、摘要、关键词与正文（写作时只需修改此文件）
+│   ├── refs.bib            # 参考文献库（可选，支持 GB/T 7714-2015 自动排版）
+│   └── assets/             # 图片资源目录（封面校徽及正文插图）
+├── PROMPT.md               # AI 写作 Prompt 模板（一键成稿 / 分步协作）
+├── README.md               # 项目说明
+├── REFERENCES.md           # AI 协作说明、Typst Skills 与其他 SJTU 模板参考
+└── AGENTS.md               # AI 协作规范与项目约束
 ```
 
 ## 默认排版规范
@@ -29,7 +30,7 @@ modern-sjtu-essay/
 - **结构与引注**：
   - 支持中文摘要、中文关键词。
   - 使用 `#footnote[...]` 生成**页下脚注**（带圈数字 `①②③`，宋体小五）。
-  - 参考文献支持手动条目（`#references(...)`）或 `refs.bib` + `#bibliography(..., style: "gb-7714-2015-numeric")`；若全文确无引用，可直接删除参考文献部分。
+  - 参考文献支持手动条目（`#references(...)`）或 `src/refs.bib` + `#bibliography(..., style: "gb-7714-2015-numeric")`；若全文确无引用，可直接删除参考文献部分。
 
 ## 快速开始
 
@@ -39,22 +40,22 @@ modern-sjtu-essay/
 
 ### 编写与编译
 
-1. 编辑 `main.typ`，填写封面信息、摘要、关键词和正文内容。
+1. 编辑 `src/main.typ`，填写封面信息、摘要、关键词和正文内容（如需让 AI 按模板协助写作，可直接参考 [PROMPT.md](./PROMPT.md)）。
 2. 编译导出 PDF（提交时请按课程要求命名，如 `学号-姓名-结课论文.pdf`）：
 
 ```bash
-typst compile main.typ "学号-姓名-结课论文.pdf"
+typst compile src/main.typ "学号-姓名-结课论文.pdf"
 ```
 
 如需实时预览，可使用 VS Code 的 `Tinymist Typst` 插件，或运行：
 
 ```bash
-typst watch main.typ
+typst watch src/main.typ
 ```
 
 ## 字体说明
 
-模板在 `template.typ` 中配置了跨平台字体回退链：
+模板在 `src/template.typ` 中配置了跨平台字体回退链：
 
 - **正文宋体**：`Times New Roman` → `Liberation Serif` → `SimSun` → `Songti SC` → `STSong` → `Noto Serif CJK SC`
 - **标题黑体**：`Arial` → `Liberation Sans` → `SimHei` → `Heiti SC` → `STHeiti` → `Noto Sans CJK SC`
