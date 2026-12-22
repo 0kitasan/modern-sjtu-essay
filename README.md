@@ -4,6 +4,12 @@
 
 > 定位说明：区别于学位论文（`modern-sjtu-thesis`）与工科实验报告（`modern-sjtu-report`），本项目专注于以论述文体、中文摘要、关键词与页下脚注为核心的课程结业论文。
 
+## 效果预览
+
+| 封面页 | 正文页 |
+| :---: | :---: |
+| ![封面页预览](./docs/preview-cover.png) | ![正文页预览](./docs/preview-body.png) |
+
 ## 目录结构
 
 ```text
@@ -13,9 +19,11 @@ modern-sjtu-essay/
 │   ├── main.typ            # 内容层：论文元信息、摘要、关键词与正文（写作时只需修改此文件）
 │   ├── refs.bib            # 参考文献库（可选，支持 GB/T 7714-2015 自动排版）
 │   └── assets/             # 图片资源目录（封面校徽及正文插图）
-├── PROMPT.md               # AI 写作 Prompt 模板（一键成稿 / 分步协作）
+├── docs/
+│   ├── PROMPT.md           # AI 写作 Prompt 模板（一键成稿 / 分步协作）
+│   ├── REFERENCES.md       # AI 协作说明、Typst Skills 与其他 SJTU 模板参考
+│   └── preview-*.png       # 模板渲染预览图
 ├── README.md               # 项目说明
-├── REFERENCES.md           # AI 协作说明、Typst Skills 与其他 SJTU 模板参考
 └── AGENTS.md               # AI 协作规范与项目约束
 ```
 
@@ -40,7 +48,7 @@ modern-sjtu-essay/
 
 ### 编写与编译
 
-1. 编辑 `src/main.typ`，填写封面信息、摘要、关键词和正文内容（如需让 AI 按模板协助写作，可直接参考 [PROMPT.md](./PROMPT.md)）。
+1. 编辑 `src/main.typ`，填写封面信息、摘要、关键词和正文内容（如需让 AI 按模板协助写作，可直接参考 [docs/PROMPT.md](./docs/PROMPT.md)）。
 2. 编译导出 PDF（提交时请按课程要求命名，如 `学号-姓名-结课论文.pdf`）：
 
 ```bash
@@ -64,4 +72,4 @@ typst watch src/main.typ
 
 ## 参考与构建说明
 
-本项目使用 **Google Antigravity**（`gemini-4-neon`）配合 [claude-skill-typst](https://github.com/lucifer1004/claude-skill-typst) 辅助构建与排版验收。更多 Typst Agent Skills 及其他 SJTU Typst 模板对比见 [REFERENCES.md](./REFERENCES.md)。
+本项目使用 **Google Antigravity**（`gemini-4-neon`）配合 [claude-skill-typst](https://github.com/lucifer1004/claude-skill-typst) 辅助构建与排版验收。更多 Typst Agent Skills 及其他 SJTU Typst 模板对比见 [docs/REFERENCES.md](./docs/REFERENCES.md)。
