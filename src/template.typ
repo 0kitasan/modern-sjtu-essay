@@ -151,10 +151,10 @@
       #let lbl(s) = align(left + bottom)[
         #text(font: font-kai, size: zihao.sanhao, weight: "bold", stroke: 0.028em + black)[#s]
       ]
-      #let val(s, align-h: center) = block(
+      #let val(s, align-h: center, pad-left: 0pt, pad-right: 0pt) = block(
         width: 100%,
         stroke: (bottom: 0.625pt + black),
-        inset: (bottom: 2pt),
+        inset: (left: pad-left, right: pad-right, bottom: 2pt),
       )[
         #set align(align-h + bottom)
         #set par(leading: 0.6em, first-line-indent: 0pt)
@@ -187,9 +187,9 @@
           [],
           grid.cell(colspan: 4, lbl("类　　别：")),
           grid.cell(colspan: 2, val(category)),
-          // Row 5: 上课时间
+          // Row 5: 上课时间（左右各留 1.3cm 对称下划线余白，使起止年份均在 1.9cm 内居中）
           lbl("上课时间："),
-          val(start-year),
+          val(start-year, pad-left: 1.3cm),
           val("年"),
           val(start-month),
           val("月"),
@@ -197,7 +197,7 @@
           val(end-year),
           val("年"),
           grid.cell(colspan: 2, val(end-month)),
-          val("月", align-h: left),
+          val("月", pad-right: 1.3cm),
         )
       ]
     ]
