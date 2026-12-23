@@ -4,9 +4,8 @@
 
 ### 本项目使用的 AI、Agent 与 Skill
 
-- **AI 模型**：`gemini-4-neon`
 - **Agent**：Google Antigravity
-- **Skill**：[lucifer1004/claude-skill-typst](https://github.com/lucifer1004/claude-skill-typst)（安装于工作区 `.agents/skills/typst/`，用于 Typst 0.15+ 语法规范检查、模板最佳实践审查与编译验证）
+- **主力 Skill**：`typst-author-chinese`（原使用 [lucifer1004/claude-skill-typst](https://github.com/lucifer1004/claude-skill-typst) `/typst`，后因中文学术排版需求切换为中文专项 Skill `typst-author-chinese`，内置 Typst 0.15+ 官方文档镜像与中文排版参考，覆盖 `latin-in-cjk` 标点隔离、Word 行距换算、伪粗体、可变字体字重、首行缩进局部重置与逐页渲染目检）
 
 ### 其他 Typst Agent Skills 参考
 

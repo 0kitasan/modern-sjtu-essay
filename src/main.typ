@@ -4,16 +4,19 @@
 // typst compile src/main.typ "学号-姓名-结课论文.pdf"
 
 #show: paper.with(
-  subtitle: "研究生课程结业论文",
+  subtitle: "研究生课程论文",
   course: "示例课程名称",
   title: "示例论文题目：基于 Typst 的课程论文排版模板演示",
   author: "张三",
   student-id: "123456789012",
-  department: "示例学院",
   major: "示例专业",
+  category: "硕士研究生",
   instructor: "李四",
-  date: "2026年12月",
-  logo: image("assets/sjtu-logo.png", width: 5.5cm),
+  start-year: "2026",
+  start-month: "9",
+  end-year: "2026",
+  end-month: "12",
+  logo: image("assets/sjtu-logo.png", width: 8.5cm),
   abstract: [
     本文为 `modern-sjtu-essay` 模板的占位示例文档。摘要部分通常控制在 150 至 300 字之间，用于简要概括论文的研究背景、核心论点、分析路径与主要结论。此处填充若干占位文字，以展示中文摘要在宋体小四号字、1.25 倍行距及两端对齐下的实际排版效果。
   ],
