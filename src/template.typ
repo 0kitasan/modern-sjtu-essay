@@ -219,6 +219,7 @@
     separator: line(length: 35%, stroke: 0.5pt + black),
     clearance: 0.8em,
     gap: 0.4em,
+    indent: 0pt,
   )
   show footnote.entry: it => {
     set text(font: font-song, size: zihao.xiaowu)
