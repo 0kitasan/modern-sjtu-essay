@@ -21,6 +21,7 @@ modern-sjtu-essay/
 │   └── assets/             # 图片资源目录（封面校徽及正文插图）
 ├── docs/
 │   ├── PROMPT.md           # AI 写作 Prompt 模板（一键成稿 / 分步协作）
+│   ├── WRITING_GUIDE.md    # 中文课程论文通用写作规范与去“AI 味”自查清单
 │   ├── REFERENCES.md       # AI 协作说明、Typst Skills 与其他 SJTU 模板参考
 │   └── preview-*.png       # 模板渲染预览图
 ├── README.md               # 项目说明
